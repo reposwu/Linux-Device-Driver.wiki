@@ -1,4 +1,16 @@
+# **The Role of the Device Driver**
+# **Splitting the Kernel**
+# **Loadable Modules**
+# **Classes of Devices and Modules**
+# **Security Issue**
+# **Version Numbers**
+# **License Terms**
+# **Joining the Kernel Development Community**
+# **Overview of the Book**
+
 # The Role of the Device Driver
-# Splitting the Kernel
-# Loadable Modules
-# Classes of Devices and Modules
+
+  Most programming problems can be split into two parts: 
+ 
+  ##  what capabilities are to be provided(the mechanism)
+  ##  how those capabilities can be used  (the policy)
